@@ -22,8 +22,8 @@ export const GAME = {
   },
 
   firestore: false,
-  apiUrl: 'https://snake-api.vercel.app/api/game',
-  origins: ['https://snake-api.vercel.app'],
+  apiUrl: 'https://snake-delta-drab.vercel.app/api/game',
+  origins: ['https://snake-delta-drab.vercel.app'],
 
   csp: { play: null },
 
