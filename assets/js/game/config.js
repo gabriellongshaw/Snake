@@ -8,7 +8,7 @@ export const GAME = {
   manifestDescription: 'The classic snake game. Eat apples, earn coins, shop for colours, hats and boards, and climb the leaderboard.',
   keywords: 'Snake, snake game, classic snake, apple game, web game, browser game, Gabriel Longshaw',
   tagline: "Eat. Grow. Don't crash.",
-  siteUrl: 'https://www.gabriellongshaw.co.uk/projects/Snake/',
+  siteUrl: 'https://www.gabriellongshaw.co.uk/projects/snake/',
   preview: { width: 1200, height: 630, alt: 'Snake: a green snake chasing an apple across a checkered board with a Play button' },
   orientation: null,
 
@@ -27,7 +27,7 @@ export const GAME = {
 
   csp: { play: null },
 
-  release: { repo: 'gabriellongshaw/Snake', tagPrefix: 'v' },
+  release: { repo: 'gabriellongshaw/snake', tagPrefix: 'v' },
 
   copy: {
     players: 'players',
